@@ -1,0 +1,37 @@
+# Dependencies & build outputs
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/__pycache__/
+*.pyc
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+
+# Runtime logs, backups & temp job files
+backend/logs/
+backend/backups/
+backend/data/*.subtitles.json
+backend/data/*.config.json
+backend/data/projects.db.json
+backend/data/exports.json
+backend/data/*.uploads.json
+
+# Generated media (keep directory placeholders)
+raw-footage/*
+!raw-footage/.gitkeep
+style-reference/*
+!style-reference/.gitkeep
+export/*
+!export/.gitkeep
+
+.DS_Store
+Thumbs.db

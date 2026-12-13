@@ -1,0 +1,17 @@
+**/node_modules
+**/.next
+**/.env
+**/.env.*
+!**/.env.example
+**/__pycache__
+backend/logs
+backend/backups
+backend/data/*.subtitles.json
+backend/data/*.config.json
+raw-footage/*
+!raw-footage/.gitkeep
+style-reference/*
+!style-reference/.gitkeep
+export/*
+!export/.gitkeep
+.git

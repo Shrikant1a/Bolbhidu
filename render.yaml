@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: viral-reel-studio-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: standard
+    healthCheckPath: /api/health
+    disk:
+      name: vrs-media-storage
+      mountPath: /app/raw-footage
+      sizeGB: 20
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "4000"
+      - key: CORS_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: MAX_CONCURRENT_JOBS
+        value: "2"
+      - key: MAX_QUEUED_JOBS
+        value: "20"
+      - key: JOB_TIMEOUT_MS
+        value: "600000"
